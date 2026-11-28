@@ -1,7 +1,7 @@
 {
-  "name": "twtai",
+  "name": "Marketplace",
   "owner": {
-    "name": "Aman Talwar"
+    "name": "sameersy-91"
   },
   "metadata": {
     "description": "Reference marketplace for the AI-Powered Documentation Mastery program — documentation skills, an agent, hooks, MCP servers, and a Markdown language server.",
